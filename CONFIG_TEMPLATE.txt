@@ -1,0 +1,51 @@
+# Configuration Template for Config.java
+# COPY THESE VALUES INTO src/main/java/org/example/Config.java
+
+## Football API
+
+### Option 1: football-data.org (recommended)
+FOOTBALL_API_KEY=YOUR_API_KEY_FROM_FOOTBALL_DATA_ORG
+FOOTBALL_API_BASE_URL=https://api.football-data.org/v4
+
+### Option 2: api-football.com
+FOOTBALL_API_KEY=YOUR_API_KEY_FROM_API_FOOTBALL
+FOOTBALL_API_BASE_URL=https://api-football-v1.p.rapidapi.com
+RAPIDAPI_HOST=api-football-v1.p.rapidapi.com
+
+## Kicktipp.com Login Credentials
+
+KICKTIPP_EMAIL=your-email@example.com
+KICKTIPP_PASSWORD=your-password
+
+# How to find the Community ID:
+# 1. Go to https://www.kicktipp.com
+# 2. Open your prediction game
+# 3. The URL looks like: https://www.kicktipp.com/games/COMMUNITY_ID/...
+# 4. Copy the COMMUNITY_ID
+
+KICKTIPP_COMMUNITY_ID=12345678
+
+## Bot Configuration
+
+# Timeout for Selenium (seconds)
+TIMEOUT_SECONDS=10
+
+# Show browser window for debugging? (true = hidden, false = visible)
+HEADLESS_MODE=false
+
+# How many times to retry on error?
+RETRY_ATTEMPTS=3
+RETRY_DELAY_MS=2000
+
+## Prediction Parameters
+
+# Home advantage (1.2 = 20% advantage)
+HOME_ADVANTAGE_FACTOR=1.2
+
+# Weight of current form (0.0-1.0)
+FORM_WEIGHT=0.3
+
+# Weight of head-to-head statistics (0.0-1.0)
+HEAD_TO_HEAD_WEIGHT=0.2
+
+
